@@ -1,1 +1,104 @@
-# FoxCloud Releases
+<div align="center">
+
+# 🦊 FoxCloud Releases
+
+**Seu disco no Telegram.** No Windows (disco virtual `T:\`) e no Android (app para o mesmo canal).
+
+Este repositório guarda os **instaladores** e o manifesto de atualização (`version.json`).
+O código-fonte fica em [KitsuneBan/FoxCloud_code](https://github.com/KitsuneBan/FoxCloud_code).
+
+[![Última versão](https://img.shields.io/github/v/release/KitsuneBan/FoxCloud_releases?label=vers%C3%A3o&color=ff7a1a&style=for-the-badge)](https://github.com/KitsuneBan/FoxCloud_releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/KitsuneBan/FoxCloud_releases/total?color=ff5e6c&style=for-the-badge)](https://github.com/KitsuneBan/FoxCloud_releases/releases)
+![Windows](https://img.shields.io/badge/Windows-10%2F11-FF7A1A?style=for-the-badge&logo=windows&logoColor=white)
+![Android](https://img.shields.io/badge/Android-7%2B-FF5E6C?style=for-the-badge&logo=android&logoColor=white)
+
+[![Baixar para Windows](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Baixar-FoxCloud.exe-FF7A1A?style=for-the-badge)](https://github.com/KitsuneBan/FoxCloud_releases/releases/latest/download/FoxCloud.exe)
+[![Baixar APK Android](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Baixar-FoxCloud.apk-FF5E6C?style=for-the-badge)](https://github.com/KitsuneBan/FoxCloud_releases/releases/latest/download/FoxCloud.apk)
+[![Ver release](https://img.shields.io/badge/%F0%9F%93%8B_Ver-release-1D1D1F?style=for-the-badge)](https://github.com/KitsuneBan/FoxCloud_releases/releases/latest)
+
+</div>
+
+---
+
+## ⬇️ Download
+
+| Plataforma | Arquivo | Como instalar |
+| :--- | :--- | :--- |
+| 🪟 **Windows 10/11** | [`FoxCloud.exe`](https://github.com/KitsuneBan/FoxCloud_releases/releases/latest/download/FoxCloud.exe) | Baixe, execute e conecte sua conta do Telegram. O instalador do WinFsp vai embutido: nada a mais para instalar. |
+| 📱 **Android 7+** | [`FoxCloud.apk`](https://github.com/KitsuneBan/FoxCloud_releases/releases/latest/download/FoxCloud.apk) | Baixe no celular, abra o arquivo e permita a instalação de fontes desconhecidas. |
+
+> 🔁 O app do Windows verifica sozinho o [manifesto de atualização](https://github.com/KitsuneBan/FoxCloud_releases/releases/latest/download/version.json). Quando há versão nova, ele baixa, confere o SHA-256 e atualiza.
+
+---
+
+## ✨ O que tem em cada versão
+
+| | Recurso | O que faz |
+| :---: | :--- | :--- |
+| 💾 | **Disco virtual `T:\`** | Monta uma unidade no Windows. Aparece em "Este PC". |
+| 📱 | **App Android** | Lista, envia e baixa os mesmos arquivos do canal no celular. |
+| ⏯️ | **Transferências controladas** | Pausar, retomar e cancelar qualquer envio ou download em andamento. |
+| 🗑️ | **Lixeira compartilhada** | Arquivos e pastas excluídos vão para a lixeira do canal por 30 dias. Restaure ou apague para sempre, no PC ou no Android. |
+| 🖼️ | **Galeria e visualizador** | Miniaturas de fotos e vídeos. Abre imagem (com zoom), vídeo, áudio, PDF, texto, Word, Excel e PowerPoint no próprio app. |
+| ⚡ | **Envio em paralelo** | Até 16 conexões ao mesmo tempo. Arquivos grandes vão em pedaços de 512 MB. |
+| 🗂️ | **Pastas e índice** | Pastas, busca, renomear, detalhes e reconstrução do índice pelo canal do Telegram. |
+| 🌗 | **Tema claro e escuro** | Cartões de 20 px, botões pílula e as cores laranja `#FF7A1A` → coral `#FF5E6C`. |
+| 🔄 | **Atualização automática** | Manifesto JSON com verificação de SHA-256 e rollback. |
+
+A lista completa das novidades de cada versão está na página de [**Releases**](https://github.com/KitsuneBan/FoxCloud_releases/releases).
+
+---
+
+## 🚢 Versões recentes
+
+| Versão | Destaques |
+| :--- | :--- |
+| **v0.8.0** | Pausar, retomar e cancelar transferências. Lixeira compartilhada entre PC e Android. Arquivos vazios voltam a aparecer. |
+| **v0.7.0** | Galeria, visualizador interno (imagem, vídeo, áudio, PDF, Office), explorador com busca e aba Ajustes no Android. |
+| **v0.6.0** | Primeiro app Android (`FoxCloud.apk`), com login por QR code, lista, envio, download e nova pasta. |
+| **v0.5.0** | Ajustes finais do app do Windows antes do Android. |
+
+---
+
+## 📦 O que cada release entrega
+
+| Arquivo | Para que serve |
+| :--- | :--- |
+| `FoxCloud.exe` | App do Windows em arquivo único, com o WinFsp embutido. |
+| `FoxCloud.apk` | App do Android assinado, para ARM 32/64 bits e x64. |
+| `version.json` | Manifesto lido pelo app do Windows: `version`, `url`, `notes` e `sha256`. |
+
+---
+
+## 📋 Requisitos
+
+| Plataforma | Requisitos |
+| :--- | :--- |
+| Windows | Windows 10/11 (64 bits). Conexão com a internet. Conta no Telegram. |
+| Android | Android 7 ou mais novo. Conexão com a internet. Conta no Telegram. |
+| Telegram | Um canal chamado `FoxCloud` na sua conta. O app cria o canal se ele não existir. |
+
+---
+
+## 📱 FoxCloud no Android
+
+O que você envia no PC aparece no celular, e o que você envia no celular aparece no PC.
+
+> ⚠️ **No Android não existe disco montado.** O `T:\` depende do WinFsp, que é só do Windows. No celular, o app lista os arquivos do canal e usa o seletor de arquivos do sistema para enviar e salvar.
+
+---
+
+## ⚠️ Avisos
+
+- O Telegram não oferece garantia para uso como disco. Não use como única cópia de dados importantes.
+- Contas sem acesso por cerca de 18 meses podem ser apagadas pelo Telegram.
+- Enviar milhares de arquivos pequenos pode gerar bloqueios temporários (*flood wait*). O app controla o ritmo.
+- A criptografia ponta a ponta fica para uma fase futura.
+
+---
+
+<div align="center">
+
+Feito com 🧡 por [KitsuneBan](https://github.com/KitsuneBan)
+
+</div>
