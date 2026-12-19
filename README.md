@@ -55,6 +55,7 @@ A lista completa das novidades de cada versão está na página de [**Releases**
 
 | Versão | Destaques |
 | :--- | :--- |
+| **v0.9.1** | Corrige a busca no Android, que agora mostra pastas, e o aviso cortado no seletor de destino. |
 | **v0.9.0** | Mover arquivos e pastas no Android, com seleção múltipla e criação de pasta no destino. Busca em todo o canal no Windows. Nova interface com logos e ícones redondos e cores por tipo de arquivo. |
 | **v0.8.0** | Pausar, retomar e cancelar transferências. Lixeira compartilhada entre PC e Android. Arquivos vazios voltam a aparecer. |
 | **v0.7.0** | Galeria, visualizador interno (imagem, vídeo, áudio, PDF, Office), explorador com busca e aba Ajustes no Android. |
