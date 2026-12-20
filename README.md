@@ -44,12 +44,14 @@ O código-fonte fica em [KitsuneBan/FoxCloud_code](https://github.com/KitsuneBan
 | 🔗 | **Atalho na área de trabalho** | No Windows, o atalho **FoxCloud** é criado e atualizado sozinho e sempre abre a versão instalada do app. |
 | 🔀 | **Conflito ao mover** | Se já existe item com o mesmo nome no destino, escolha **Manter os dois** (`nome (2)`) ou **Substituir** (o antigo vai para a Lixeira). |
 | 🔎 | **Busca e ordenação** | Busca sem acento com destaque e contagem, e ordenação por nome, data ou tamanho no Windows e no Android. |
-| 🖼️ | **Galeria e visualizador** | Miniaturas de fotos e vídeos. Abre imagem (com zoom), vídeo, áudio, PDF, texto, Word, Excel e PowerPoint no próprio app. |
+| 🧭 | **Barra lateral no Windows** | Menu recolhível com **Arquivos**, **Galeria**, **Transferências**, **Lixeira**, **Favoritos/Recentes** e **Ajustes**, item ativo em laranja e selo de contagem. |
+| 🖼️ | **Galeria e visualizador** | Miniaturas de fotos e vídeos com filtros (Tudo, Fotos, Vídeos, Áudios) e busca na Galeria do Windows, por pasta ou em todo o canal. Abre imagem (com zoom e prévia rápida), vídeo, áudio, PDF, texto, Word, Excel e PowerPoint no próprio app. |
+| ▶️ | **Player completo** | No Windows (LibVLC) e no Android: play/pause, barra de progresso, volume, mudo, tela cheia, velocidade de 0,75x a 2x, legendas `.srt`/`.vtt`, retomada da posição e fila com faixa anterior e próxima. No Windows, atalhos `Espaço`, setas, `F`, `M` e `Esc`. |
 | ⚡ | **Envio em paralelo** | Até 16 conexões ao mesmo tempo. Arquivos grandes vão em pedaços de 512 MB. |
 | 🗂️ | **Pastas e índice** | Pastas, busca, renomear, detalhes e reconstrução do índice pelo canal do Telegram. |
 | 🌗 | **Tema claro e escuro** | Cartões de 20 px, botões pílula e as cores laranja `#FF7A1A` → coral `#FF5E6C`. |
 | 🔄 | **Atualização automática** | Manifesto JSON com verificação de SHA-256 e rollback. |
-| 🎬 | **Player e editor de texto** | No Android, o player lembra a posição, tem velocidade de 0,75x a 2x e mostra legendas `.srt`/`.vtt`. Arquivos `.txt` podem ser editados no app. |
+| 🎬 | **Editor de texto** | No Android, arquivos `.txt` podem ser editados no app; ao salvar, a versão anterior vai para a Lixeira. |
 | 📤 | **Envio em segundo plano** | No Android, escolha vários arquivos e continue o envio com o app minimizado, com notificação de progresso. |
 | ✅ | **Puxar para atualizar e desfazer** | No Android, arraste a lista para baixo para atualizar e use **Desfazer** depois de mover, renomear ou excluir. Também há modo grade, lixeira em lote, duplicar, favoritos e recentes. |
 | 🖱️ | **Arrastar e soltar no Windows** | Arraste itens para uma pasta, use miniaturas, `F2` para renomear e `Delete` para a Lixeira. |
@@ -62,6 +64,7 @@ A lista completa das novidades de cada versão está na página de [**Releases**
 
 | Versão | Destaques |
 | :--- | :--- |
+| **v0.12.0** | Barra lateral com seções e selos no Windows. Galeria em grade com miniaturas, filtros, busca e prévia no Windows. Player completo no Windows (LibVLC) e no Android: fila, volume, mudo, tela cheia, velocidade e legendas. Visualizador de fotos com zoom e rotação no Windows. |
 | **v0.11.0** | Player com posição, velocidade e legendas e editor de texto no Android. Envio em segundo plano com notificação, puxar para atualizar, desfazer, modo grade, lixeira em lote, duplicar, favoritos e recentes. No Windows: arrastar e soltar, miniaturas e atalhos F2/Delete. |
 | **v0.10.0** | Backup automático de fotos no Android. Atalho na área de trabalho do Windows. Seleção múltipla, ordenação, busca sem acento com destaque, conflito ao mover e seletor de pasta com busca nos dois apps. |
 | **v0.9.1** | Corrige a busca no Android, que agora mostra pastas, e o aviso cortado no seletor de destino. |
