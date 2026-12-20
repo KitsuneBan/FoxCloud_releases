@@ -49,6 +49,10 @@ O código-fonte fica em [KitsuneBan/FoxCloud_code](https://github.com/KitsuneBan
 | 🗂️ | **Pastas e índice** | Pastas, busca, renomear, detalhes e reconstrução do índice pelo canal do Telegram. |
 | 🌗 | **Tema claro e escuro** | Cartões de 20 px, botões pílula e as cores laranja `#FF7A1A` → coral `#FF5E6C`. |
 | 🔄 | **Atualização automática** | Manifesto JSON com verificação de SHA-256 e rollback. |
+| 🎬 | **Player e editor de texto** | No Android, o player lembra a posição, tem velocidade de 0,75x a 2x e mostra legendas `.srt`/`.vtt`. Arquivos `.txt` podem ser editados no app. |
+| 📤 | **Envio em segundo plano** | No Android, escolha vários arquivos e continue o envio com o app minimizado, com notificação de progresso. |
+| ✅ | **Puxar para atualizar e desfazer** | No Android, arraste a lista para baixo para atualizar e use **Desfazer** depois de mover, renomear ou excluir. Também há modo grade, lixeira em lote, duplicar, favoritos e recentes. |
+| 🖱️ | **Arrastar e soltar no Windows** | Arraste itens para uma pasta, use miniaturas, `F2` para renomear e `Delete` para a Lixeira. |
 
 A lista completa das novidades de cada versão está na página de [**Releases**](https://github.com/KitsuneBan/FoxCloud_releases/releases).
 
@@ -58,6 +62,7 @@ A lista completa das novidades de cada versão está na página de [**Releases**
 
 | Versão | Destaques |
 | :--- | :--- |
+| **v0.11.0** | Player com posição, velocidade e legendas e editor de texto no Android. Envio em segundo plano com notificação, puxar para atualizar, desfazer, modo grade, lixeira em lote, duplicar, favoritos e recentes. No Windows: arrastar e soltar, miniaturas e atalhos F2/Delete. |
 | **v0.10.0** | Backup automático de fotos no Android. Atalho na área de trabalho do Windows. Seleção múltipla, ordenação, busca sem acento com destaque, conflito ao mover e seletor de pasta com busca nos dois apps. |
 | **v0.9.1** | Corrige a busca no Android, que agora mostra pastas, e o aviso cortado no seletor de destino. |
 | **v0.9.0** | Mover arquivos e pastas no Android, com seleção múltipla e criação de pasta no destino. Busca em todo o canal no Windows. Nova interface com logos e ícones redondos e cores por tipo de arquivo. |
