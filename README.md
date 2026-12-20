@@ -46,7 +46,7 @@ O código-fonte fica em [KitsuneBan/FoxCloud_code](https://github.com/KitsuneBan
 | 🔎 | **Busca e ordenação** | Busca sem acento com destaque e contagem, e ordenação por nome, data ou tamanho no Windows e no Android. |
 | 🧭 | **Barra lateral no Windows** | Menu recolhível com **Arquivos**, **Galeria**, **Transferências**, **Lixeira**, **Favoritos/Recentes** e **Ajustes**, item ativo em laranja e selo de contagem. |
 | 🖼️ | **Galeria e visualizador** | Miniaturas de fotos e vídeos com filtros (Tudo, Fotos, Vídeos, Áudios) e busca na Galeria do Windows, por pasta ou em todo o canal. Abre imagem (com zoom e prévia rápida), vídeo, áudio, PDF, texto, Word, Excel e PowerPoint no próprio app. |
-| ▶️ | **Player completo** | No Windows (LibVLC) e no Android: play/pause, barra de progresso, volume, mudo, tela cheia, velocidade de 0,75x a 2x, legendas `.srt`/`.vtt`, retomada da posição e fila com faixa anterior e próxima. No Windows, atalhos `Espaço`, setas, `F`, `M` e `Esc`. |
+| ▶️ | **Player completo** | No Windows (LibVLC) e no Android: play/pause, barra de progresso, volume, mudo, tela cheia, velocidade de 0,75x a 2x, legendas `.srt`/`.vtt` (no Windows, desenhadas pelo próprio player sobre o vídeo), retomada da posição e fila com faixa anterior e próxima. No Windows, atalhos `Espaço`, setas, `F`, `M` e `Esc`. |
 | ⚡ | **Envio em paralelo** | Até 16 conexões ao mesmo tempo. Arquivos grandes vão em pedaços de 512 MB. |
 | 🗂️ | **Pastas e índice** | Pastas, busca, renomear, detalhes e reconstrução do índice pelo canal do Telegram. |
 | 🌗 | **Tema claro e escuro** | Cartões de 20 px, botões pílula e as cores laranja `#FF7A1A` → coral `#FF5E6C`. |
@@ -64,6 +64,7 @@ A lista completa das novidades de cada versão está na página de [**Releases**
 
 | Versão | Destaques |
 | :--- | :--- |
+| **v0.12.1** | Corrige as legendas do player no Windows, que agora aparecem sobre o vídeo, o zoom e a rotação de fotos, que ficam centralizados, e a tecla Espaço, que pausa o player sem reabrir a mídia. |
 | **v0.12.0** | Barra lateral com seções e selos no Windows. Galeria em grade com miniaturas, filtros, busca e prévia no Windows. Player completo no Windows (LibVLC) e no Android: fila, volume, mudo, tela cheia, velocidade e legendas. Visualizador de fotos com zoom e rotação no Windows. |
 | **v0.11.0** | Player com posição, velocidade e legendas e editor de texto no Android. Envio em segundo plano com notificação, puxar para atualizar, desfazer, modo grade, lixeira em lote, duplicar, favoritos e recentes. No Windows: arrastar e soltar, miniaturas e atalhos F2/Delete. |
 | **v0.10.0** | Backup automático de fotos no Android. Atalho na área de trabalho do Windows. Seleção múltipla, ordenação, busca sem acento com destaque, conflito ao mover e seletor de pasta com busca nos dois apps. |
