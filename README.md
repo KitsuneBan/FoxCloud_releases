@@ -40,7 +40,10 @@ O código-fonte fica em [KitsuneBan/FoxCloud_code](https://github.com/KitsuneBan
 | ⏯️ | **Transferências controladas** | Pausar, retomar e cancelar qualquer envio ou download em andamento. |
 | 🗑️ | **Lixeira compartilhada** | Arquivos e pastas excluídos vão para a lixeira do canal por 30 dias. Restaure ou apague para sempre, no PC ou no Android. |
 | 📂 | **Mover e selecionar** | No Android, mova arquivos e pastas para outra pasta, inclusive uma pasta nova criada na hora. Selecione vários itens e mova ou exclua todos juntos. |
-| 🔎 | **Busca no canal** | Filtra arquivos e pastas pelo nome em todo o canal, direto no painel do Windows. |
+| ☁️ | **Backup automático de fotos** | No Android, envia fotos e vídeos novos para uma pasta do canal, por álbum, como o Google Fotos. Pode exigir Wi‑Fi e roda em segundo plano. |
+| 🔗 | **Atalho na área de trabalho** | No Windows, o atalho **FoxCloud** é criado e atualizado sozinho e sempre abre a versão instalada do app. |
+| 🔀 | **Conflito ao mover** | Se já existe item com o mesmo nome no destino, escolha **Manter os dois** (`nome (2)`) ou **Substituir** (o antigo vai para a Lixeira). |
+| 🔎 | **Busca e ordenação** | Busca sem acento com destaque e contagem, e ordenação por nome, data ou tamanho no Windows e no Android. |
 | 🖼️ | **Galeria e visualizador** | Miniaturas de fotos e vídeos. Abre imagem (com zoom), vídeo, áudio, PDF, texto, Word, Excel e PowerPoint no próprio app. |
 | ⚡ | **Envio em paralelo** | Até 16 conexões ao mesmo tempo. Arquivos grandes vão em pedaços de 512 MB. |
 | 🗂️ | **Pastas e índice** | Pastas, busca, renomear, detalhes e reconstrução do índice pelo canal do Telegram. |
@@ -55,6 +58,7 @@ A lista completa das novidades de cada versão está na página de [**Releases**
 
 | Versão | Destaques |
 | :--- | :--- |
+| **v0.10.0** | Backup automático de fotos no Android. Atalho na área de trabalho do Windows. Seleção múltipla, ordenação, busca sem acento com destaque, conflito ao mover e seletor de pasta com busca nos dois apps. |
 | **v0.9.1** | Corrige a busca no Android, que agora mostra pastas, e o aviso cortado no seletor de destino. |
 | **v0.9.0** | Mover arquivos e pastas no Android, com seleção múltipla e criação de pasta no destino. Busca em todo o canal no Windows. Nova interface com logos e ícones redondos e cores por tipo de arquivo. |
 | **v0.8.0** | Pausar, retomar e cancelar transferências. Lixeira compartilhada entre PC e Android. Arquivos vazios voltam a aparecer. |
