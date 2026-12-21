@@ -36,6 +36,8 @@ O código-fonte fica em [KitsuneBan/FoxCloud_code](https://github.com/KitsuneBan
 | | Recurso | O que faz |
 | :---: | :--- | :--- |
 | 💾 | **Disco virtual `T:\`** | Monta uma unidade no Windows. Aparece em "Este PC". |
+| 🔒 | **Criptografia opcional** | Ative em Ajustes com uma senha. Os novos envios são cifrados com AES-256 antes de ir para o Telegram; a senha nunca sai do aparelho. |
+| 🧹 | **Limite do cache** | O cache local tem teto (padrão 5 GB no Windows e 2 GB no Android) e apaga sozinho os arquivos usados há mais tempo. |
 | 📱 | **App Android** | Lista, envia e baixa os mesmos arquivos do canal no celular. |
 | ⏯️ | **Transferências controladas** | Pausar, retomar e cancelar qualquer envio ou download em andamento. |
 | 🗑️ | **Lixeira compartilhada** | Arquivos e pastas excluídos vão para a lixeira do canal por 30 dias. Restaure ou apague para sempre, no PC ou no Android. |
@@ -52,7 +54,7 @@ O código-fonte fica em [KitsuneBan/FoxCloud_code](https://github.com/KitsuneBan
 | 🌗 | **Tema claro e escuro** | Cartões de 20 px, botões pílula e as cores laranja `#FF7A1A` → coral `#FF5E6C`. |
 | 🔄 | **Atualização automática** | Manifesto JSON com verificação de SHA-256 e rollback. |
 | 🎬 | **Editor de texto** | No Android, arquivos `.txt` podem ser editados no app; ao salvar, a versão anterior vai para a Lixeira. |
-| 📤 | **Envio em segundo plano** | No Android, escolha vários arquivos e continue o envio com o app minimizado, com notificação de progresso. |
+| 📤 | **Envio em segundo plano** | No Android, envios, downloads e backup continuam com o app minimizado, com um único aviso silencioso de progresso e um aviso de conclusão. |
 | ✅ | **Puxar para atualizar e desfazer** | No Android, arraste a lista para baixo para atualizar e use **Desfazer** depois de mover, renomear ou excluir. Também há modo grade, lixeira em lote, duplicar, favoritos e recentes. |
 | 🖱️ | **Arrastar e soltar no Windows** | Arraste itens para uma pasta, use miniaturas, `F2` para renomear e `Delete` para a Lixeira. |
 
@@ -64,6 +66,7 @@ A lista completa das novidades de cada versão está na página de [**Releases**
 
 | Versão | Destaques |
 | :--- | :--- |
+| **v0.13.0** | Limite do cache local com limpeza automática dos mais antigos. Criptografia opcional AES-256 dos novos envios com senha. Android mais leve, aviso único de progresso com barra, aviso de conclusão só em segundo plano e melhorias no player e no visualizador de imagens. |
 | **v0.12.1** | Corrige as legendas do player no Windows, que agora aparecem sobre o vídeo, o zoom e a rotação de fotos, que ficam centralizados, e a tecla Espaço, que pausa o player sem reabrir a mídia. |
 | **v0.12.0** | Barra lateral com seções e selos no Windows. Galeria em grade com miniaturas, filtros, busca e prévia no Windows. Player completo no Windows (LibVLC) e no Android: fila, volume, mudo, tela cheia, velocidade e legendas. Visualizador de fotos com zoom e rotação no Windows. |
 | **v0.11.0** | Player com posição, velocidade e legendas e editor de texto no Android. Envio em segundo plano com notificação, puxar para atualizar, desfazer, modo grade, lixeira em lote, duplicar, favoritos e recentes. No Windows: arrastar e soltar, miniaturas e atalhos F2/Delete. |
